@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/Aryaman431/leetcode/tree/master/0027-remove-element) |
 | [0048-rotate-image](https://github.com/Aryaman431/leetcode/tree/master/0048-rotate-image) |
+| [0217-contains-duplicate](https://github.com/Aryaman431/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Aryaman431/leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Aryaman431/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0561-array-partition](https://github.com/Aryaman431/leetcode/tree/master/0561-array-partition) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/Aryaman431/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Aryaman431/leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Aryaman431/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0561-array-partition](https://github.com/Aryaman431/leetcode/tree/master/0561-array-partition) |
@@ -48,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Aryaman431/leetcode/tree/master/0013-roman-to-integer) |
+| [0217-contains-duplicate](https://github.com/Aryaman431/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Aryaman431/leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Aryaman431/leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Math
